@@ -4,11 +4,13 @@
 
 An original isometric AI-company tycoon prototype. Train one persistent in-game neural core, test its skills, publish it, and expand the company.
 
-## Download
+## Current build
 
-Download the complete source bundle: [Neural Foundry 0.8.3 — Diagnostics ZIP](Neural_Foundry_AI_Tycoon_v0.8.3_DIAGNOSTICS.zip).
+The verified v0.8.3 ZIP is currently distributed separately in the ChatGPT conversation. The repository README documents the project; the source bundle has not been published here because this repository is currently public and the intended visibility has not been confirmed.
 
-Extract the archive and run `start_game.bat` on Windows. The launcher prefers Python 3.8+ and starts the local server; if Python is unavailable, it falls back to opening `index.html` directly.
+## Run on Windows
+
+Extract the ZIP and run `start_game.bat`. The launcher prefers Python 3.8+ and starts the local server; if Python is unavailable, it falls back to opening `index.html` directly.
 
 ## NF Core limitations
 
